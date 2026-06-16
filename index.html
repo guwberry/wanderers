@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Little Memory Box</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="intro-active">
+  <section class="gift-intro" id="giftIntro" aria-labelledby="giftTitle">
+    <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
+    <div class="gift-card">
+      <!-- Edit the birthday nickname here if you want. -->
+      <p class="tiny-label">a tiny surprise for you</p>
+      <h1 id="giftTitle">Happy Birthday, Cutiepie <span aria-hidden="true">&#127872;</span></h1>
+      <p>Ready to open your little gift?</p>
+
+      <div class="gift-box" id="giftBox" aria-hidden="true">
+        <div class="gift-box__lid"></div>
+        <div class="gift-box__bow"></div>
+        <div class="gift-box__body"></div>
+        <div class="gift-box__ribbon"></div>
+      </div>
+
+      <button class="button button--primary" id="openGift" type="button">Open My Gift</button>
+    </div>
+  </section>
+
+  <div class="page" id="mainWebsite" aria-hidden="true">
+    <header class="hero" id="top">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="brand" href="#top">Our little memory museum</a>
+        <a href="#note">Love Note</a>
+        <a href="#memories">Memories</a>
+        <a href="#reasons">Reasons</a>
+      </nav>
+
+      <div class="floating-hearts" aria-hidden="true">
+        <span>&#9825;</span>
+        <span>&#10022;</span>
+        <span>&#9825;</span>
+      </div>
+
+      <div class="hero__content fade-in">
+        <p class="tiny-label">made by abiyy</p>
+        <h2>Our Little Memory Museum</h2>
+        <p class="hero__subtitle">everything that we went through (so far)</p>
+        <a class="button button--primary" href="#note">Start Reading</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="section love-note reveal" id="note" aria-labelledby="noteTitle">
+        <div class="section__inner note-paper">
+          <p class="tiny-label">awbawbawbawbawb</p>
+          <h2 id="noteTitle">Morning cutiepiee</h2>
+          <!-- Edit this message to make it sound exactly like you. -->
+          <p>
+            YAYAYAYA baby dah bangun!! Abiy made this website specially for your birthday.
+            Baca elok elok tauu
+          </p>
+        </div>
+      </section>
+
+      <section class="section memories-section" id="memories" aria-labelledby="memoriesTitle">
+        <div class="section__inner">
+          <div class="section-heading reveal">
+            <p class="tiny-label">the pricess that i know</p>
+            <h2 id="memoriesTitle">Memory Cards</h2>
+            <p>Tap a card to read more</p>
+          </div>
+
+          <div class="memory-grid">
+            <!-- Edit each memory below. Replace photo paths, dates, captions, and longer stories. -->
+            <article class="memory-card reveal"
+              data-title="The First Chat"
+              data-date="Date: 10 march 2024"
+              data-image="/images/photo1.jpeg"
+              data-long-story="I think this is after we went out with sarah, zakwan and intan. Honestly abiy was also looking to try dating you at the time.">
+              <div class="photo-frame">
+                <!-- Replace this image path with your real photo. -->
+                <img src="/images/photo1.jpeg" alt="Placeholder for The First Hello">
+              </div>
+              <div class="memory-card__body">
+                <p class="date">Date: 10 march 2024</p>
+                <h3>The First Chat</h3>
+                <p class="caption">The first time ever we chatted, and we were also very clumsy back then.</p>
+                <button class="button button--soft open-memory" type="button">Open this memory</button>
+              </div>
+            </article>
+
+            <article class="memory-card reveal"
+              data-title="Our First Picture Together"
+              data-date="Date: 12 april 2024"
+              data-image="/images/photo2.jpeg"
+              data-long-story="First time we ever take a picture together, you came to my house during raya. I still remember this moment.">
+              <div class="photo-frame">
+                <!-- Replace this image path with your real photo. -->
+                <img src="/images/photo2.jpeg" alt="Placeholder for Our First Picture">
+              </div>
+              <div class="memory-card__body">
+                <p class="date">Date: 12 april 2024</p>
+                <h3>Our First Picture Together</h3>
+                <p class="caption">We were so embarassed to take a single picture hesbsbhebs</p>
+                <button class="button button--soft open-memory" type="button">Open this memory</button>
+              </div>
+            </article>
+
+            <article class="memory-card reveal"
+              data-title="The Moment I Fell Harder"
+              data-date="Date: 22 april 2024"
+              data-image="/images/photo3.jpeg"
+              data-long-story="Even though i only say that abiy demam je you still had the effort to ask whats my actual condition with my classmates.">
+              <div class="photo-frame">
+                <!-- Replace this image path with your real photo. -->
+                <img src="/images/photo3.jpeg" alt="Placeholder for The Moment I Fell Harder">
+              </div>
+              <div class="memory-card__body">
+                <p class="date">Date: 22 april 2024</p>
+                <h3>The Moment I Fell Harder</h3>
+                <p class="caption">The way you were genuinely cared about me makes me realize you were the one.</p>
+                <button class="button button--soft open-memory" type="button">Open this memory</button>
+              </div>
+            </article>
+
+            <article class="memory-card reveal"
+              data-title="Our Funniest Memory"
+              data-date="Date: 21 may 2026"
+              data-image="/images/photo4.jpeg"
+              data-long-story="I remember when we were sleepcalling, and abiy kept making jokes over and over. we ended up laughing all night.">
+              <div class="photo-frame">
+                <!-- Replace this image path with your real photo. -->
+                <img src="/images/photo4.jpeg" alt="Placeholder for Our Funniest Memory">
+              </div>
+              <div class="memory-card__body">
+                <p class="date">Date: 21 may 2026</p>
+                <h3>Our Funniest Memory</h3>
+                <p class="caption">The night where we were drunk and kept making jokes</p>
+                <button class="button button--soft open-memory" type="button">Open this memory</button>
+              </div>
+            </article>
+
+            <article class="memory-card reveal"
+              data-title="My Favorite Thing About You"
+              data-date="Date: Forever"
+              data-image="/images/photo5.jpeg"
+              data-long-story="Everytime im lonely, sad, stressed, baby kept coming to abiy no matter what. thats what i like the most about you">
+              <div class="photo-frame">
+                <!-- Replace this image path with your real photo. -->
+                <img src="/images/photo5.jpeg" alt="Placeholder for My Favorite Thing About You">
+              </div>
+              <div class="memory-card__body">
+                <p class="date">Date: Forever</p>
+                <h3>My Favorite Thing About You</h3>
+                <p class="caption">I always need company, and youre the first person who comes to teman abiy</p>
+                <button class="button button--soft open-memory" type="button">Open this memory</button>
+              </div>
+            </article>
+
+            <article class="memory-card reveal"
+              data-title="The Future I Keep Dreaming About"
+              data-date="Date: Still being written"
+              data-image="/images/photo6.jpeg"
+              data-long-story="I want to marry you as soon as possible, i want to be able to live under the same roof, i want to make sure our relationship is eternal.">
+              <div class="photo-frame">
+                <!-- Replace this image path with your real photo. -->
+                <img src="/images/photo6.jpeg" alt="Placeholder for The Future I Keep Dreaming About">
+              </div>
+              <div class="memory-card__body">
+                <p class="date">Date: Still being written</p>
+                <h3>The Future I Keep Dreaming About</h3>
+                <p class="caption">Everything we planned will go accordingly, dont worryy</p>
+                <button class="button button--soft open-memory" type="button">Open this memory</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reasons-section" id="reasons" aria-labelledby="reasonsTitle">
+        <div class="section__inner">
+          <div class="section-heading reveal">
+            <p class="tiny-label">tiny notes, huge feelings</p>
+            <h2 id="reasonsTitle">Little Reasons I Love You</h2>
+            <p>Twenty little notes you can rewrite with your own favorite reasons.</p>
+          </div>
+
+          <div class="reasons-grid">
+            <!-- Edit these sticky-note reasons with your own words. -->
+            <div class="reason-card reveal">your smile</div>
+            <div class="reason-card reveal">your laugh</div>
+            <div class="reason-card reveal">your soft heart</div>
+            <div class="reason-card reveal">the way you care</div>
+            <div class="reason-card reveal">how you make everything better</div>
+            <div class="reason-card reveal">your sleepy voice</div>
+            <div class="reason-card reveal">your tiny jokes</div>
+            <div class="reason-card reveal">the way you listen</div>
+            <div class="reason-card reveal">your warm hugs</div>
+            <div class="reason-card reveal">your patience</div>
+            <div class="reason-card reveal">your beautiful mind</div>
+            <div class="reason-card reveal">your brave little heart</div>
+            <div class="reason-card reveal">how safe you feel</div>
+            <div class="reason-card reveal">your random stories</div>
+            <div class="reason-card reveal">your cute face</div>
+            <div class="reason-card reveal">your kindness</div>
+            <div class="reason-card reveal">your dreams</div>
+            <div class="reason-card reveal">the way you love</div>
+            <div class="reason-card reveal">ordinary days with you</div>
+            <div class="reason-card reveal">simply you</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section final-section reveal" id="final" aria-labelledby="finalTitle">
+        <div class="section__inner final-note">
+          <p class="tiny-label">one last thing</p>
+          <h2 id="finalTitle">One Last Thing...</h2>
+          <!-- Edit this birthday message if you want it more personal. -->
+          <p>
+            You are my favorite person, my safest place, and the sweetest part of my life.
+            Happy Birthday, Cutiepie. I love you more than words can fit on this tiny website.
+          </p>
+          <button class="button button--primary" id="replayTour" type="button">Open Again From The Start</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal" id="memoryModal" aria-hidden="true">
+    <div class="modal__overlay" data-close-modal></div>
+    <section class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal__image photo-frame">
+        <img id="modalImage" src="/images/photo1.jpg" alt="">
+      </div>
+      <div class="modal__content">
+        <p class="date" id="modalDate">Date</p>
+        <h2 id="modalTitle">Memory Title</h2>
+        <p id="modalStory">Story text</p>
+        <button class="button button--primary modal__close" type="button" data-close-modal>
+          keep this memory safe
+        </button>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
